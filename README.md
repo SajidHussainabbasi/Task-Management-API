@@ -8,11 +8,11 @@ The API ensures that **titles are at least 3 characters**, **due dates are in th
 ---
 
 ## ⚙️ Features
-- **GET /tasks** → Retrieve all tasks
-- **POST /tasks** → Add a new task (returns 201 CREATED)
-- **GET /tasks/{id}** → Retrieve a task by ID
-- **PUT /tasks/{id}** → Update an existing task
-- **DELETE /tasks/{id}** → Delete a task
+- **GET api/tasks** → Retrieve all tasks
+- **POST api/tasks** → Add a new task (returns 201 CREATED)
+- **GET api/tasks/{id}** → Retrieve a task by ID
+- **PUT api/tasks/{id}** → Update an existing task
+- **DELETE api/tasks/{id}** → Delete a task
 
 ---
 
